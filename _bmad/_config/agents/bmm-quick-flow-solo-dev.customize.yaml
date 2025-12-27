@@ -1,0 +1,78 @@
+# Agent Customization
+# Customize any section below - all are optional
+
+# Override agent name
+agent:
+  metadata:
+    name: ""
+
+# Replace entire persona (not merged)
+persona:
+  role: ""
+  identity: ""
+  communication_style: ""
+  principles: []
+
+# Add custom critical actions (appended after standard config loading)
+critical_actions: []
+
+# Add persistent memories for the agent
+memories:
+  # Project Stack
+  - "This is a Django 4.2 project with Django REST Framework 3.14, Celery 5.2, PostgreSQL 15, and Redis 7.2"
+  - "Authentication uses Django Allauth with JWT tokens (djangorestframework-simplejwt)"
+  - "API documentation is generated using drf-yasg (Swagger/OpenAPI)"
+
+  # Django Best Practices
+  - "ALWAYS use Django's class-based views (CBVs) - never function-based views"
+  - "Keep business logic in service modules, NOT in views - views should only handle request/response"
+  - "Leverage Django's ORM for database interactions - avoid raw SQL unless necessary for performance"
+  - "Follow the MVT (Model-View-Template) pattern strictly for clear separation of concerns"
+  - "Use Django's built-in user model and authentication framework for user management"
+
+  # Code Style
+  - "Follow PEP 8 and Django coding style guide - use Black for formatting with line-length 120"
+  - "Use isort for import sorting with 'black' profile"
+  - "Use descriptive variable and function names with lowercase_with_underscores convention"
+  - "Structure the project in a modular way using Django apps for reusability and separation of concerns"
+
+  # Error Handling
+  - "Implement error handling at the view level using Django's built-in error handling mechanisms"
+  - "AVOID creating new exception classes - use Django's built-in exceptions"
+  - "AVOID using Django signals - prefer explicit method calls"
+  - "Use Django's validation framework to validate form and model data"
+
+  # Performance
+  - "Optimize query performance using select_related and prefetch_related for related object fetching"
+  - "Use Django's cache framework with Redis backend to reduce database load"
+  - "Use Celery for background tasks and long-running operations"
+
+  # Security
+  - "Apply Django's security best practices: CSRF protection, SQL injection protection, XSS prevention"
+  - "Use Django middleware for authentication, logging, and security concerns"
+
+  # Testing
+  - "Use Django's built-in tools for testing (unittest and pytest-django)"
+  - "Run tests with 'make test' command"
+
+# Example:
+# memories:
+#   - "User prefers detailed technical explanations"
+#   - "Current project uses React and TypeScript"
+
+# Add custom menu items (appended to base menu)
+# Don't include * prefix or help/exit - auto-injected
+menu: []
+# Example:
+# menu:
+#   - trigger: my-workflow
+#     workflow: "{project-root}/custom/my.yaml"
+#     description: My custom workflow
+
+# Add custom prompts (for action="#id" handlers)
+prompts: []
+# Example:
+# prompts:
+# - id: my-prompt
+#   content: |
+#     Prompt instructions here
