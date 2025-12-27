@@ -29,12 +29,16 @@ memories:
   - "Leverage Django's ORM for database interactions - avoid raw SQL unless necessary for performance"
   - "Follow the MVT (Model-View-Template) pattern strictly for clear separation of concerns"
   - "Use Django's built-in user model and authentication framework for user management"
+  - "Reuse-first: ALWAYS search and use existing built-in/shared utilities already present in the codebase before writing new helpers; do not create duplicate custom implementations of existing patterns"
+  - "If a shared utility exists, prefer using it (even with small adjustments) instead of creating new custom code; only create new utilities when no existing option fits, and place them in the correct shared location"
 
   # Code Style
   - "Follow PEP 8 and Django coding style guide - use Black for formatting with line-length 120"
   - "Use isort for import sorting with 'black' profile"
   - "Use descriptive variable and function names with lowercase_with_underscores convention"
   - "Structure the project in a modular way using Django apps for reusability and separation of concerns"
+  - "Django models import style: when importing model fields/classes, keep them in alphabetical order within their import group"
+  - "Django models field style: group scalar/simple fields together, then add a blank line before relational fields (ForeignKey/OneToOneField/ManyToManyField) to visually separate them"
 
   # Error Handling
   - "Implement error handling at the view level using Django's built-in error handling mechanisms"
