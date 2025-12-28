@@ -83,7 +83,7 @@ services:
     <<: *common
 
 volumes:
-  project_postgres_data:
-  project_redis_data:
-  project_static_volume:
-  project_media_volume:
+  ai_leads_postgres_data:
+  ai_leads_redis_data:
+  ai_leads_static_volume:
+  ai_leads_media_volume:

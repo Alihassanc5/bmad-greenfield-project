@@ -6,7 +6,7 @@ from rest_framework.response import Response
 from rest_framework.views import APIView
 
 
-logger = logging.getLogger("project")
+logger = logging.getLogger("ai_leads")
 
 
 class HealthAPIView(MainView, APIView):

@@ -2,7 +2,7 @@
 line-length = 120
 
 [tool.isort]
-known_first_party = "project"
+known_first_party = "ai_leads"
 skip = ["migrations", ".git", "__pycache__", "LC_MESSAGES", "locale", "build", "dist", ".github", ".tox", "venv", ".venv", "node_modules"]
 blocked_extensions = ["rst", "html", "js", "svg", "txt", "css", "scss", "png", "snap", "tsx", "sh"]
 lines_between_types = 1
