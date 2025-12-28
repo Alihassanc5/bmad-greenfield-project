@@ -61,7 +61,7 @@ BMAD provides a structured methodology for AI-driven software development. It gu
 
 ## Workflow Phases
 
-### Phase 0: Discovery (Optional)
+### Phase 1: Discovery (Optional)
 
 Optional workflows to clarify your vision before planning.
 
@@ -71,7 +71,7 @@ Optional workflows to clarify your vision before planning.
 | Research | analyst | `/bmad:bmm:workflows:research` | Technical/competitive analysis |
 | Product Brief | analyst | `/bmad:bmm:workflows:create-product-brief` | Strategic product planning |
 
-### Phase 1: Planning
+### Phase 2: Planning
 
 Define what you're building.
 
@@ -80,7 +80,7 @@ Define what you're building.
 | PRD | pm | `/bmad:bmm:workflows:create-prd` | Product Requirements Document |
 | UX Design | ux-designer | `/bmad:bmm:workflows:create-ux-design` | UX patterns and design (if UI exists) |
 
-### Phase 2: Solutioning
+### Phase 3: Solutioning
 
 Design how you'll build it.
 
@@ -91,7 +91,7 @@ Design how you'll build it.
 | Test Design | tea | `/bmad:bmm:workflows:testarch-test-design` | System-level testability review |
 | Implementation Readiness | architect | `/bmad:bmm:workflows:check-implementation-readiness` | Validate all artifacts before coding |
 
-### Phase 3: Implementation
+### Phase 4: Implementation
 
 Build and deliver.
 
