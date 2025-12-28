@@ -54,10 +54,13 @@
 
 ## BMAD Integration
 
-This project includes BMAD Method (BMM) integration for AI-assisted development:
+This project includes BMAD Method (BMM) integration for AI-assisted development.
+
+**[Complete BMAD Method Guide](./BMAD_METHOD_GUIDE.md)** - Full documentation on using BMAD for project planning and development.
 
 | Component | Location |
 |-----------|----------|
+| BMAD Guide | `docs/BMAD_METHOD_GUIDE.md` |
 | Agent Config | `_bmad/_config/agents/` |
 | Workflows | `_bmad/bmm/workflows/` |
 | Dev Rules | `_bmad/_config/agents/bmm-dev.customize.yaml` |
