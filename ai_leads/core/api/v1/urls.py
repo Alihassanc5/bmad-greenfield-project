@@ -1,6 +1,6 @@
 from django.urls import path
 
-from project.core.api.v1.views import HealthAPIView
+from ai_leads.core.api.v1.views import HealthAPIView
 
 
 urlpatterns = [
